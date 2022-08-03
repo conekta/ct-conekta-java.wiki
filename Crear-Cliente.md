@@ -1,7 +1,7 @@
 
 
 Para implementar un cliente se puede realizar de la siguiente forma:
-
+```java
     public Customer createCustomer(Customer customer) {
 
         try {
@@ -11,7 +11,8 @@ Para implementar un cliente se puede realizar de la siguiente forma:
             //TODO Manejo de la excepción a conveniencia
         }
         return null;
-    }`
+    }
+```
 
 # Instrucciones para el uso del método **createCustomer**
 
