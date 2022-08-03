@@ -1,9 +1,12 @@
 
+
+> Todas las implementación requieren instanciar el objeto **conekta.io.client.impl.CustomersClient** 
+
+`CustomersClient customersClient = new CustomersClient();`
+
 # Crear Cliente
 
 Para implementar un cliente se puede realizar de la siguiente forma:
-
-`    CustomersClient customersClient = new CustomersClient();
 
     public Customer createCustomer(Customer customer) {
 
@@ -20,3 +23,7 @@ Para implementar un cliente se puede realizar de la siguiente forma:
 2. Declarar un objeto de tipo **conekta.io.model.impl.Customer**, este objeto recibirá la respuesta del consumo del servicio de la creación del cliente.
 3. Recibir un objeto de tipo **conekta.io.model.impl.Customer**, esta estructura facilita los datos requeridos por **conekta-api** para la creación de un customer.
 4. Manejo de la excepción, esto debido a que durante el consumo del servio podría generar ciertos errores en el momento de la ejecución, ya sea porque **conekta-api** esta fuera de servicio o por alguna inconsistencia en la data enviada
+
+# **Consultar Cliente**
+
+La cosulta de cliente
