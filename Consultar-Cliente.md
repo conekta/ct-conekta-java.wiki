@@ -1,6 +1,6 @@
 La consulta de cliente requiere como parámetro el identificador del cliente "customerId" de tipo String. y su funcion puede ser implementada de la siguiente manera:
 
-```
+```java
    public Customer retrieveCustomer(String customerId) {
         try {
             Customer customer = customersClient.retrieveCustomer(customerId);
