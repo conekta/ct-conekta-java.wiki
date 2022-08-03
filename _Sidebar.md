@@ -2,3 +2,4 @@
    * [Crear Cliente](https://github.com/conekta/ct-conekta-java/wiki/Crear-Cliente)
    * [Consultar Cliente](https://github.com/conekta/ct-conekta-java/wiki/Consultar-Cliente)
    * [Consultar Clientes](https://github.com/conekta/ct-conekta-java/wiki/Consultar-Clientes)
+   * [Actualizar Cliente](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Clientes)
