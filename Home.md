@@ -5,3 +5,6 @@ El proyecto **ct-conekta-java** contiene varias de las bibliotecas nativas de **
 Pero navegar a través de Javadoc no siempre es la forma más efectiva de aprender cómo hacer el mejor uso de una biblioteca. Aquí, tratamos de proporcionar explicaciones legibles y agradables de algunas de las características más populares y poderosas de Guava.
 
 Este _wiki_ es un trabajo en progreso, y es posible que partes de él aún estén en construcción.
+
+* Utilidades básicas: 
+   * [Implementaciones](https://github.com/conekta/ct-conekta-java/wiki/Implementaciones): Explica la forma basica de invocar las utilidades de clientes que abstraen los servicios de `conekta-api` explicadas en el [DevCenter](https://developers.conekta.com/reference/autenticaci%C3%B3n)
