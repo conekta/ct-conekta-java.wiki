@@ -28,10 +28,14 @@ Para implementar un cliente se puede realizar de la siguiente forma:
 
 La consulta de cliente requiere como parámetro el identificador del cliente "customerId" de tipo String. y su funcion puede ser implementada de la siguiente manera:
 
-`        try {
-        Customer  customer = customersClient.retrieveCustomer(customerId);
+```
+   public Customer retrieveCustomer(String customerId) {
+        try {
+            Customer customer = customersClient.retrieveCustomer(customerId);
             return customer;
         } catch (Exception exp) {
             //TODO Mamejo de la expecion a conveniencia
         }
-        return null;`
+        return null;
+   }
+```
