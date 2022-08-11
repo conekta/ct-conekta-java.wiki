@@ -12,3 +12,4 @@
    * [Actualizar Orden](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Orden)
 * Objetos Comunes a la Lib
    * [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
+   * [ConektaErrorResponse](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Error-Response)
