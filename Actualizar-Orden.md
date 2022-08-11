@@ -7,7 +7,7 @@ Para implementar la actualización de una orden se puede realizar de la siguient
     }
 ```
 
-# Instrucciones para el uso del método **createOrder**
+# Instrucciones para el uso del método **updateOrder**
 
 1. Instancia un objeto de tipo **conekta.io.client.impl.OrdersClient**, este ya trae implementado características como las de credenciales y otros encabezados necesarios para el consumo del servicio de **conekta-api**.
 
