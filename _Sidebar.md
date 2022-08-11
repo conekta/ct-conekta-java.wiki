@@ -7,3 +7,4 @@
    * [Eliminar Cliente](https://github.com/conekta/ct-conekta-java/wiki/Eliminar-Cliente)
 * Ordenes
    * [Crear Orden](https://github.com/conekta/ct-conekta-java/wiki/Crear-Orden)
+   * [Actualizar Orden](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Orden)
