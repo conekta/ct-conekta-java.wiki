@@ -10,5 +10,5 @@
 * Ordenes
    * [Crear Orden](https://github.com/conekta/ct-conekta-java/wiki/Crear-Orden)
    * [Actualizar Orden](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Orden)
-* ObjetosConekta
+* Objetos Comunes a la Lib
    * [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
