@@ -1,27 +1,26 @@
-Para eliminar un cliente se puede realizar de la siguiente forma:
+### Funcionamiento:
+
+La eliminación de clientes funciona de manera lógica y es un borrado total, es decir, un nuevo campo deleted=true aparecerá en las propiedades del customer eliminado y no será posible ejercer operaciones con el mismo.
+
+### Ejemplo:
 
 ```java
-    public Customer deleteCustomer(String customerId) {
-        try {
-            Customer customer = customersClient.deleteCustomer(customerId);
-            return customer;
-        } catch (Exception exp) {
-            //TODO Mamejo de la expecion a conveniencia
-        }
-        return null;
+    public ConektaResponse<Customer> deleteCustomer(String customerId) {
+        ConektaAuthenticator.getInstance();
+        ConektaAuthenticator.setCredentials("key_test", "");
+        return customersClient.deleteCustomer(customerId);
     }
 ```
 
-# Instrucciones para el uso del método **deleteCustomer**
+### Pre-requisito
 
-1. Instancia un objeto de tipo **conekta.io.client.impl.CustomersClient**, este ya trae implementado características como las de credenciales y otros encabezados necesarios para el consumo del servicio de **conekta-api**.
+Setear variables de autenticacion previamente con los metodos:
 
-2. Declarar un objeto de tipo **conekta.io.model.impl.Customer**, este objeto recibirá la respuesta del consumo del servicio de la creación del cliente.
+```java
+   ConektaAuthenticator.getInstance();
+   ConektaAuthenticator.setCredentials("key_test", "");
+```
 
-3. Recibir una variable de tipo String, que indica el id del cliente que se desea eliminar.
+### Respuesta
 
-4. Recibir un objeto de tipo **conekta.io.model.impl.Customer**, esta estructura facilita los datos requeridos por conekta-api para la creación de un customer
-> Este objeto que retorna tienen la particularidad que en sus atributos retornara uno con nombre de **delete** que estará seteado en **true** si la operación fue correcta.
-
-# Nota
-Manejo de la excepción, esto debido a que durante el consumo del servio podría generar ciertos errores en el momento de la ejecución, ya sea porque conekta-api esta fuera de servicio o por alguna inconsistencia en la data enviada
+```customersClient.deleteCustomer(customerId)``` genera un objeto ```ConektaResponse<Customer>```, el mismo se encuentra explicado en la pagina de [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
