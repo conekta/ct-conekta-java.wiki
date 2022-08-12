@@ -1,28 +1,28 @@
-Para implementar la actualización de un cliente se puede realizar de la siguiente forma:
+La actualizacion del cliente requiere dos parametros, el cliente que se va a actualizar y el objeto con el/los campos a actualizar.
+
+### Ejemplo de update:
 
 ```java
-    public Customer updateCustomer(String customerId, Customer customer) {
-        try {
-            Customer customers = customersClient.updateCustomer(customerId, customer);
-            return customers;
-        } catch (Exception exp) {
-            //TODO Mamejo de la expecion a conveniencia
-        }
-        return null;
+    public ConektaResponse<Customer> updateCustomer(String customerId, Customer customer) {
+        ConektaAuthenticator.getInstance();
+        ConektaAuthenticator.setCredentials("key_test", "");
+        return customersClient.updateCustomer(customerId, customer);
     }
 ```
 
-# Instrucciones para el uso del método **updateCustomer**
+### Instrucciones para el uso del método **updateCustomer**
 
-1. Instancia un objeto de tipo **conekta.io.client.impl.CustomersClient**, este ya trae implementado características como las de credenciales y otros encabezados necesarios para el consumo del servicio de **conekta-api**.
+1. Setear variables de autenticacion previamente con los metodos:
 
-2. Declarar un objeto de tipo **conekta.io.model.impl.Customer**, este objeto recibirá la respuesta del consumo del servicio de la creación del cliente.
+```java
+   ConektaAuthenticator.getInstance();
+   ConektaAuthenticator.setCredentials("key_test", "");
+```
 
-3. Recibir un objeto de tipo **conekta.io.model.impl.Customer**, esta estructura facilita los datos requeridos por **conekta-api** para la creación de un customer.
-> Para este caso solo bastaría con incluir el atributo que se desea modificar
+2. ```customersClient.updateCustomer(customerId, customer)``` genera un objeto ```ConektaResponse<Customer>```, el mismo se encuentra explicado en la pagina de [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
 
-4. Recibir una variable de tipo Sting donde indique el id del cliente que se requiere modificar
+3. El objeto `Customer` con campos a actualizar puede poseer uno o mas de todos estos campos:
 
-# Nota
+![image](https://user-images.githubusercontent.com/14501704/184422035-d448b863-6ccb-4c91-b381-1ebd26a5df3c.png)
 
-Manejo de la excepción, esto debido a que durante el consumo del servio podría generar ciertos errores en el momento de la ejecución, ya sea porque conekta-api esta fuera de servicio o por alguna inconsistencia en la data enviada
+4. Recibir una variable de tipo String donde indique el id del cliente que se requiere modificar
