@@ -1,24 +1,24 @@
+La creacion de un cliente requiere un parametro de objeto `CustomerReq`, el mismo contiene los atributos necesarios para crear un cliente en el formato adecuado que lo solicita la api de conekta.
+
+Ejemplo CustomerReq:
+
+<img width="459" alt="image" src="https://user-images.githubusercontent.com/14501704/184411196-3fe22772-9407-4cc3-9291-427102f8fb2e.png">
 
 
-Para implementar un cliente se puede realizar de la siguiente forma:
 ```java
-    public Customer createCustomer(Customer customer) {
-
-        try {
-            Customer cus = customersClient.createCustomer(customer);
-            return cus;
-        } catch (Exception exp) {
-            //TODO Manejo de la excepción a conveniencia
-        }
-        return null;
+    public ConektaResponse<Customer> createCustomer(CustomerReq customer){
+        ConektaAuthenticator.getInstance();
+        ConektaAuthenticator.setCredentials("key_test", "");
+        return customersClient.createCustomer(customer);
     }
 ```
+# Instrucciones para el uso del método:
 
-# Instrucciones para el uso del método **createCustomer**
+Setear variables de autenticacion previamente con los metodos:
 
-1. Instancia un objeto de tipo **conekta.io.client.impl.CustomersClient**, este ya trae implementado características como las de credenciales y otros encabezados necesarios para el consumo del servicio de **conekta-api**.
-2. Declarar un objeto de tipo **conekta.io.model.impl.Customer**, este objeto recibirá la respuesta del consumo del servicio de la creación del cliente.
-3. Recibir un objeto de tipo **conekta.io.model.impl.Customer**, esta estructura facilita los datos requeridos por **conekta-api** para la creación de un customer.
+```java
+   ConektaAuthenticator.getInstance();
+   ConektaAuthenticator.setCredentials("key_test", "");
+```
 
-# Nota
-Manejo de la excepción, esto debido a que durante el consumo del servio podría generar ciertos errores en el momento de la ejecución, ya sea porque **conekta-api** esta fuera de servicio o por alguna inconsistencia en la data enviada
+```customersClient.createCustomer(customer)``` genera un objeto ```ConektaResponse<Customer>```, el mismo se encuentra explicado en la pagina de [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
