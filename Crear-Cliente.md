@@ -13,7 +13,7 @@ La creacion de un cliente requiere un parametro de objeto `CustomerReq`, el mism
         return customersClient.createCustomer(customer);
     }
 ```
-# Instrucciones para el uso del método:
+### Instrucciones para el uso del método:
 
 Setear variables de autenticacion previamente con los metodos:
 
