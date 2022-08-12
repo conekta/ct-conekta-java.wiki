@@ -1,21 +1,20 @@
-Para implementar un cliente se puede realizar de la siguiente forma:
+La consulta de clientes puede ser implementada de la siguiente manera y puede o no traer un objeto de tipo `String` llamado `next` que corresponde al paginado, en el caso de venir vacio es interpretado como `null` y trae la primera pagina, de lo contrario trae la pagina correspondiente a los customers que siguen a la `ID` del customer indicado en `next`
+
 ```java
-    public PaginatedConektaObject<Customer> getCustomers(String next) {
-        try {
-            return customersClient.getCustomers(next);
-        } catch (Exception exp) {
-            exp.toString();
-        }
-        return null;
+    public ConektaResponse<PaginatedConektaObject<Customer>> getCustomers(String next) {
+        this.authenticate();
+        return customersClient.getCustomers(next);
     }
 ```
+### Pre-requisito
 
-# Instrucciones para el uso del método **getCustomers**
+Setear variables de autenticacion previamente con los metodos:
 
-Instancia un objeto de tipo conekta.io.client.impl.CustomersClient, este ya trae implementado características como las de credenciales y otros encabezados necesarios para el consumo del servicio de conekta-api.
-Declarar un objeto de tipo conekta.io.model.impl.Customer, este objeto recibirá la respuesta del consumo del servicio de la creación del cliente.
-Recibir un objeto de tipo conekta.io.model.impl.Customer, esta estructura facilita los datos requeridos por conekta-api para la creación de un customer.
+```java
+   ConektaAuthenticator.getInstance();
+   ConektaAuthenticator.setCredentials("key_test", "");
+```
 
-# Nota
-Manejo de la excepción, esto debido a que durante el consumo del servio podría generar ciertos errores en el momento de la ejecución, ya sea porque conekta-api esta fuera de servicio o por alguna inconsistencia en la data enviada
+### Respuesta
 
+```customersClient.customersClient.getCustomers(next)``` genera un objeto ```ConektaResponse<PaginatedConektaObject<Customer>>```, el mismo se encuentra explicado en la pagina de [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
