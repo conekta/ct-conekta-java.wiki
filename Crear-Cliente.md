@@ -4,7 +4,7 @@ La creacion de un cliente requiere un parametro de objeto `CustomerReq`, el mism
 
 <img width="459" alt="image" src="https://user-images.githubusercontent.com/14501704/184411196-3fe22772-9407-4cc3-9291-427102f8fb2e.png">
 
-### Ejemplo uso:
+### Ejemplo uso createCustomer:
 
 ```java
     public ConektaResponse<Customer> createCustomer(CustomerReq customer){
