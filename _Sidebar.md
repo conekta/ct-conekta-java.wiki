@@ -10,7 +10,7 @@
 * Ordenes
    * [Crear Orden](https://github.com/conekta/ct-conekta-java/wiki/Crear-Orden)
    * [Actualizar Orden](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Orden)
-   * [Obteber cargos de una orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-cargos-de-una-orden)
+   * [Obtener cargos de una orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-cargos-de-una-orden)
 * Objetos Comunes a la Lib
    * [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
    * [ConektaErrorResponse](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Error-Response)
