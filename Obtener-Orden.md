@@ -4,7 +4,7 @@ La consulta de Order requiere como parámetro el identificador de la orden "orde
     public ConektaResponse<Order> retrieveOrder(String customerId) {
         ConektaAuthenticator.getInstance();
         ConektaAuthenticator.setCredentials("key_test", "");
-        return customersClient.retrieveOrder(orderId);
+        return ordersClient.retrieveOrder(orderId);
     }
 ```
 
