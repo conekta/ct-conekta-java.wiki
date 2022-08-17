@@ -9,6 +9,7 @@
    * [Payment Sources Cliente](https://github.com/conekta/ct-conekta-java/wiki/Payment-Sources-Cliente)
 * Ordenes
    * [Crear Orden](https://github.com/conekta/ct-conekta-java/wiki/Crear-Orden)
+   * [Obtener Orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-Orden)
    * [Actualizar Orden](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Orden)
    * [Obtener cargos de una orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-cargos-de-una-orden)
 * Objetos Comunes a la Lib
