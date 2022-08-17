@@ -1,7 +1,7 @@
 La consulta de Order requiere como parámetro el identificador de la orden "orderId" de tipo String y su funcion puede ser implementada de la siguiente manera:
 
 ```    
-    public ConektaResponse<Order> retrieveCustomer(String customerId) {
+    public ConektaResponse<Order> retrieveOrder(String customerId) {
         ConektaAuthenticator.getInstance();
         ConektaAuthenticator.setCredentials("key_test", "");
         return customersClient.retrieveOrder(orderId);
