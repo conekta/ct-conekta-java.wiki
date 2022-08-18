@@ -1,4 +1,4 @@
-La consulta de cliente requiere como parámetro el identificador del cliente "customerId" de tipo String. y su funcion puede ser implementada de la siguiente manera:
+La consulta de eventos de un cliente requiere como parámetro el identificador del cliente "customerId" de tipo String. y su funcion puede ser implementada de la siguiente manera:
 
 ```java
     public ConektaResponse<PaginatedConektaObject<Event>> getCustomerEvents(String customerId, String next) {
