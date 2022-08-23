@@ -14,6 +14,7 @@
    * [Reembolsar una orden](https://github.com/conekta/ct-conekta-java/wiki/Reembolsar-una-orden)
    * [Obtener listado de ordenes](https://github.com/conekta/ct-conekta-java/wiki/Obtener-listado-de-ordenes)
    * [Obtener cargos de una orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-cargos-de-una-orden)
+   * [Obtener un cargo de una orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-un-cargo-de-una-orden)
 * Objetos Comunes a la Lib
    * [ConektaResponse<T>](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Response)
    * [ConektaErrorResponse](https://github.com/conekta/ct-conekta-java/wiki/Conekta-Error-Response)
