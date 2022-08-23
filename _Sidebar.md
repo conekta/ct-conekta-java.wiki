@@ -11,6 +11,7 @@
    * [Crear Orden](https://github.com/conekta/ct-conekta-java/wiki/Crear-Orden)
    * [Obtener Orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-Orden)
    * [Actualizar Orden](https://github.com/conekta/ct-conekta-java/wiki/Actualizar-Orden)
+   * [Reembolsar una orden](https://github.com/conekta/ct-conekta-java/wiki/Reembolsar-una-orden)
    * [Obtener listado de ordenes](https://github.com/conekta/ct-conekta-java/wiki/Obtener-listado-de-ordenes)
    * [Obtener cargos de una orden](https://github.com/conekta/ct-conekta-java/wiki/Obtener-cargos-de-una-orden)
 * Objetos Comunes a la Lib
