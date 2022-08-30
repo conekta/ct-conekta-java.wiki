@@ -9,7 +9,7 @@ Para realizar la inclusion de la libreria es necesario agregar al archivo .pom d
         </dependency>
 ```
 
-> Todas las implementación requieren instanciar el objeto **conekta.io.client.impl.CustomersClient** 
+> Todas las implementación de clientes requieren instanciar el cliente del modelo determinado, por ejemplo para Customers: **conekta.io.client.impl.CustomersClient** 
 
 `CustomersClient customersClient = new CustomersClient();`
 
