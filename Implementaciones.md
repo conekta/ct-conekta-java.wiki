@@ -5,7 +5,7 @@ Para realizar la inclusion de la libreria es necesario agregar al archivo .pom d
         <dependency>
             <groupId>conekta.io</groupId>
             <artifactId>ct-conekta-java</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>3.0.0</version>
         </dependency>
 ```
 
