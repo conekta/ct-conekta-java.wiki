@@ -1,5 +1,5 @@
 
-Para realizar la inclusion de la libreria es necesario agregar al archivo .pom del proyecto la siguiente dependencia.
+Para realizar la inclusion de la libreria es necesario agregar al archivo pom.xml del proyecto la siguiente dependencia.
 
 ```xml
         <dependency>
